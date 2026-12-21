@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Khaled Darwish | IT Support & Software Engineering</title>
 
-<meta name="description" content="Khaled Darwish is an IT Support Specialist and Software Engineering graduate based in Lappeenranta, Finland.">
+<meta name="description" content="Khaled Darwish, IT Support Specialist and Software Engineering graduate based in Lappeenranta, Finland.">
 
 <style>
+
+/* GENERAL */
+
 * {
     box-sizing: border-box;
 }
@@ -19,11 +23,18 @@ html {
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background: #f4f7fb;
     color: #243447;
     line-height: 1.7;
 }
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* HEADER */
 
 header {
     background: #102b46;
@@ -37,8 +48,12 @@ header {
 
 .logo {
     color: white;
-    font-size: 23px;
+    font-size: 24px;
     font-weight: bold;
+}
+
+.logo span {
+    color: #43d9ca;
 }
 
 nav a {
@@ -52,20 +67,58 @@ nav a:hover {
     color: #43d9ca;
 }
 
+/* HERO */
+
 .hero {
     background: linear-gradient(120deg, #102b46, #176c83);
     color: white;
-    padding: 110px 8%;
+    padding: 100px 8%;
 }
 
-.hero h1 {
+.hero-container {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
     font-size: clamp(38px, 6vw, 65px);
     margin: 10px 0;
 }
 
-.hero p {
-    max-width: 650px;
-    font-size: 19px;
+.hero-text h3 {
+    color: #58e1d2;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+.hero-text p {
+    max-width: 600px;
+    font-size: 18px;
+    color: #e0edf5;
+}
+
+.hero-image {
+    flex: 0 1 330px;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 330px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 7px solid white;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
 }
 
 .button {
@@ -79,6 +132,12 @@ nav a:hover {
     font-weight: bold;
 }
 
+.button:hover {
+    background: #5be1d5;
+}
+
+/* SECTIONS */
+
 section {
     padding: 70px 8%;
 }
@@ -86,12 +145,15 @@ section {
 h2 {
     color: #123957;
     font-size: 32px;
+    margin-bottom: 25px;
 }
 
-.container {
-    max-width: 1150px;
-    margin: auto;
+.section-description {
+    color: #607789;
+    max-width: 750px;
 }
+
+/* CARDS */
 
 .cards {
     display: grid;
@@ -105,11 +167,18 @@ h2 {
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }
 
 .card h3 {
     color: #126c91;
 }
+
+/* SKILLS */
 
 .skills {
     display: flex;
@@ -122,26 +191,43 @@ h2 {
     color: #174b68;
     padding: 10px 17px;
     border-radius: 25px;
+    font-weight: 500;
 }
+
+/* CONTACT */
 
 .contact {
     background: #e8f2f7;
 }
 
-.contact a {
-    display: inline-block;
-    margin: 8px;
-    padding: 10px 18px;
+.contact-box {
     background: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #edf5f9;
     border-radius: 6px;
     color: #126c91;
     text-decoration: none;
-    border: 1px solid #c9dfe8;
+    font-weight: bold;
 }
 
-.contact a:hover {
+.contact-links a:hover {
     background: #d7f4ef;
 }
+
+/* FOOTER */
 
 footer {
     background: #102b46;
@@ -150,7 +236,10 @@ footer {
     padding: 25px;
 }
 
-@media (max-width: 600px) {
+/* MOBILE */
+
+@media (max-width: 768px) {
+
     header {
         padding: 20px;
     }
@@ -160,21 +249,40 @@ footer {
         margin: 5px;
     }
 
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-image img {
+        width: 230px;
+        height: 230px;
+    }
+
     section {
         padding: 50px 6%;
     }
 
-    .hero {
-        padding: 75px 6%;
-    }
 }
+
 </style>
+
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="logo">Khaled Darwish</div>
+
+    <div class="logo">
+        Khaled <span>Darwish</span>
+    </div>
 
     <nav>
         <a href="#home">Home</a>
@@ -184,30 +292,60 @@ footer {
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </header>
 
 <main>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
-    <div class="container">
 
-        <p>IT SUPPORT | SOFTWARE ENGINEERING | FINLAND</p>
+    <div class="hero-container">
 
-        <h1>Khaled Darwish</h1>
+        <div class="hero-text">
 
-        <p>
-            IT Support Specialist and Software Engineering
-            graduate based in Lappeenranta, Finland.
-            Passionate about technology, programming,
-            artificial intelligence and digital innovation.
-        </p>
+            <h3>
+                IT SUPPORT | SOFTWARE ENGINEERING | FINLAND
+            </h3>
 
-        <a class="button" href="#contact">Contact Me</a>
+            <h1>Khaled Darwish</h1>
+
+            <p>
+                IT Support Specialist and Software Engineering
+                graduate based in Lappeenranta, Finland.
+            </p>
+
+            <p>
+                Passionate about technology, programming,
+                artificial intelligence and digital innovation.
+            </p>
+
+            <a href="#contact" class="button">
+                Contact Me
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="profile.jpg"
+                alt="Professional portrait"
+                width="330"
+                height="330"
+            >
+
+        </div>
 
     </div>
+
 </section>
 
+<!-- ABOUT -->
+
 <section id="about">
+
     <div class="container">
 
         <h2>About Me</h2>
@@ -215,9 +353,14 @@ footer {
         <p>
             I am an IT Support Specialist based in
             Lappeenranta, Finland, with a Bachelor's
-            degree in Software Engineering and a Finnish
-            vocational qualification in Information and
-            Communications Technology.
+            degree in Software Engineering from
+            Zarqa University in Jordan.
+        </p>
+
+        <p>
+            I also hold a Finnish vocational qualification
+            in Information and Communications Technology
+            from Saimaan ammattiopisto Sampo.
         </p>
 
         <p>
@@ -229,27 +372,38 @@ footer {
         </p>
 
     </div>
+
 </section>
 
+<!-- EXPERIENCE -->
+
 <section id="experience">
+
     <div class="container">
 
         <h2>Professional Experience</h2>
 
+        <p class="section-description">
+            Practical experience in IT support,
+            technical troubleshooting and education technology.
+        </p>
+
         <div class="cards">
 
             <div class="card">
+
                 <h3>IT Support Specialist</h3>
 
                 <p>
-                    Providing IT technical support
-                    to employees and students in
-                    educational institutions in
-                    Lappeenranta, Finland.
+                    Providing technical IT support to
+                    employees and students in educational
+                    institutions in Lappeenranta, Finland.
                 </p>
+
             </div>
 
             <div class="card">
+
                 <h3>Education Technology Support</h3>
 
                 <p>
@@ -257,24 +411,31 @@ footer {
                     iPads, printers, interactive displays,
                     classroom technology and user accounts.
                 </p>
+
             </div>
 
             <div class="card">
-                <h3>Technical Maintenance</h3>
+
+                <h3>Computer Maintenance</h3>
 
                 <p>
                     Experience in computer maintenance,
-                    troubleshooting, hardware diagnostics
+                    hardware diagnostics, troubleshooting
                     and technical problem-solving.
                 </p>
+
             </div>
 
         </div>
 
     </div>
+
 </section>
 
+<!-- EDUCATION -->
+
 <section id="education">
+
     <div class="container">
 
         <h2>Education</h2>
@@ -282,6 +443,7 @@ footer {
         <div class="cards">
 
             <div class="card">
+
                 <h3>Bachelor's Degree</h3>
 
                 <p>
@@ -289,11 +451,17 @@ footer {
                 </p>
 
                 <p>
-                    Zarqa University, Jordan
+                    Zarqa University
                 </p>
+
+                <p>
+                    Jordan
+                </p>
+
             </div>
 
             <div class="card">
+
                 <h3>Vocational Qualification</h3>
 
                 <p>
@@ -307,14 +475,19 @@ footer {
                 <p>
                     Finland | 2025
                 </p>
+
             </div>
 
         </div>
 
     </div>
+
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
+
     <div class="container">
 
         <h2>Technical Skills & Interests</h2>
@@ -322,52 +495,98 @@ footer {
         <div class="skills">
 
             <span class="skill">IT Support</span>
+
             <span class="skill">Technical Troubleshooting</span>
+
             <span class="skill">Microsoft 365</span>
+
             <span class="skill">Computer Hardware</span>
+
             <span class="skill">Software Engineering</span>
+
             <span class="skill">Programming</span>
+
             <span class="skill">Artificial Intelligence</span>
+
             <span class="skill">Cybersecurity</span>
+
             <span class="skill">Digital Infrastructure</span>
+
             <span class="skill">Device Management</span>
+
             <span class="skill">Education Technology</span>
+
+            <span class="skill">Chromebooks & iPads</span>
 
         </div>
 
     </div>
+
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
+
     <div class="container">
 
         <h2>Contact Me</h2>
 
-        <h3>Khaled Darwish</h3>
+        <p>
+            Feel free to connect with me for professional
+            opportunities, technology discussions and collaboration.
+        </p>
 
-        <p>IT Support Specialist | Software Engineering</p>
+        <div class="contact-box">
 
-        <p>Location: Lappeenranta, Finland</p>
+            <h3>Khaled Darwish</h3>
 
-        <h3>Connect With Me</h3>
+            <p>
+                IT Support Specialist | Software Engineering
+            </p>
 
-        <a href="https://www.facebook.com/khaled.drwish/"
-           target="_blank" rel="noopener noreferrer">
-            Facebook
-        </a>
+            <p>
+                Location: Lappeenranta, Finland
+            </p>
 
-        <a href="https://www.instagram.com/darwiskhaled/"
-           target="_blank" rel="noopener noreferrer">
-            Instagram
-        </a>
+            <h3>Connect With Me</h3>
+
+            <div class="contact-links">
+
+                <a
+                    href="https://www.facebook.com/khaled.drwish/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Facebook
+                </a>
+
+                <a
+                    href="https://www.instagram.com/darwiskhaled/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
 
     </div>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-    <p>© 2026 Khaled Darwish. All Rights Reserved.</p>
+
+    <p>
+        © 2026 Khaled Darwish. All Rights Reserved.
+    </p>
+
 </footer>
 
 </body>
