@@ -1,254 +1,27 @@
+bash -lc cat > /mnt/data/index.html <<'EOF'
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Khaled Darwish | IT Support & Software Engineering</title>
-
-  <meta name="description"
-        content="Khaled Darwish is an IT Support Specialist in Lappeenranta, Finland, with a background in Software Engineering, computer maintenance and networking.">
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f7fb;
-      color: #243247;
-      line-height: 1.7;
-    }
-
-    header {
-      background: linear-gradient(135deg, #071b36, #145b91);
-      color: white;
-      text-align: center;
-      padding: 75px 20px;
-    }
-
-    header h1 {
-      font-size: 42px;
-      margin-bottom: 10px;
-    }
-
-    header p {
-      font-size: 18px;
-      margin: 8px 0;
-    }
-
-    nav {
-      background: #071b36;
-      text-align: center;
-      padding: 15px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-    }
-
-    nav a:hover {
-      color: #64c7ff;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: auto;
-      padding: 25px;
-    }
-
-    section {
-      background: white;
-      margin: 25px 0;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-    }
-
-    h2 {
-      color: #145b91;
-      margin-top: 0;
-    }
-
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .skill {
-      background: #e8f3fc;
-      color: #124b78;
-      padding: 8px 14px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-
-    .button {
-      display: inline-block;
-      background: #0878bd;
-      color: white;
-      padding: 12px 22px;
-      border-radius: 8px;
-      text-decoration: none;
-      margin-top: 12px;
-    }
-
-    .button:hover {
-      background: #075b90;
-    }
-
-    footer {
-      text-align: center;
-      background: #071b36;
-      color: white;
-      padding: 22px;
-      margin-top: 30px;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 32px;
-      }
-
-      nav a {
-        display: inline-block;
-        margin: 6px;
-      }
-
-      section {
-        padding: 22px;
-      }
-    }
-  </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071525">
+<meta name="description" content="Khaled Darwish, IT Support Specialist in Lappeenranta, Finland, and Software Engineering graduate. Explore professional experience, technical skills, and interests in AI and cloud computing.">
+<title>Khaled Darwish | IT Support & Software Engineering</title>
+<meta property="og:title" content="Khaled Darwish | IT Support & Software Engineering"><meta property="og:description" content="IT Support Specialist and Software Engineering graduate based in Lappeenranta, Finland."><meta property="og:type" content="website"><meta property="og:image" content="https://khaled-darwish-fx.github.io/Cover%20IT.jpeg"><meta property="og:url" content="https://khaled-darwish-fx.github.io/">
+<style>
+:root{--bg:#071525;--panel:#10243a;--panel2:#122b43;--text:#f2f8ff;--muted:#a8bfd0;--cyan:#39d8f1;--line:rgba(136,213,242,.19)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.shell{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(7,21,37,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topinner{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:68px}.brand{text-decoration:none;font-weight:800;letter-spacing:.02em}.brand span{color:var(--cyan)}nav{display:flex;gap:23px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.88rem;color:var(--muted);font-weight:600}nav a:hover{color:var(--cyan)}.cover{height:clamp(190px,29vw,370px);background:#0b2138 url('Cover%20IT.jpeg') center center/cover no-repeat;border-bottom:1px solid var(--line)}.intro{position:relative;margin-top:-65px;display:grid;grid-template-columns:175px 1fr;align-items:end;gap:32px;padding-bottom:60px}.portrait{width:175px;height:175px;border-radius:28px;object-fit:cover;object-position:center 28%;border:5px solid var(--bg);box-shadow:0 15px 35px #0008;background:#173047}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin:0 0 8px}.introcopy{padding-top:75px}h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.08;letter-spacing:-.045em;margin:0 0 12px}.headline{font-size:clamp(1rem,2vw,1.23rem);color:#d5e9f5;margin:0 0 12px}.sub{color:var(--muted);max-width:720px;margin:0 0 22px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:10px 20px;border-radius:10px;text-decoration:none;font-weight:750;font-size:.92rem;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--cyan);color:#052132}.secondary{border:1px solid #4b7188;color:#eaf7ff}.secondary:hover{background:#17334a}main{padding-bottom:65px}.section{padding:35px 0;scroll-margin-top:80px}.sectiontitle{display:flex;align-items:center;gap:14px;margin-bottom:23px}.sectiontitle h2{font-size:clamp(1.6rem,3vw,2.15rem);margin:0;letter-spacing:-.03em}.sectiontitle:after{content:"";height:1px;flex:1;background:var(--line)}.lead{color:var(--muted);max-width:850px;font-size:1.07rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,var(--panel),#0c1e31);border:1px solid var(--line);border-radius:18px;padding:25px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:#42bfd1}.card .number{color:var(--cyan);font-weight:800;font-size:.85rem;letter-spacing:.1em}.card h3{margin:12px 0 8px;font-size:1.17rem;line-height:1.35}.card p{color:var(--muted);margin:0}.timeline{display:grid;gap:15px}.job{border-left:3px solid var(--cyan);background:var(--panel);border-radius:0 14px 14px 0;padding:22px 25px}.job h3{margin:0 0 4px}.org{color:var(--cyan);font-weight:700;margin:0 0 10px}.job p:last-child{color:var(--muted);margin-bottom:0}.edu{display:grid;grid-template-columns:1fr 1fr;gap:18px}.tags{display:flex;gap:10px;flex-wrap:wrap}.tag{border:1px solid #24546b;background:#102c40;color:#d4f5ff;padding:9px 14px;border-radius:999px;font-size:.91rem}.contact{background:linear-gradient(120deg,#103650,#0b2238);border:1px solid #28627a;border-radius:20px;padding:35px}.contact p{color:var(--muted);margin-top:0}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.88rem}.footinner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{text-decoration:none;color:var(--cyan)}@media(max-width:760px){.topinner{align-items:flex-start;padding:15px 0;flex-direction:column;gap:10px}nav{gap:12px 18px}.cover{height:190px;background-position:center}.intro{grid-template-columns:1fr;gap:8px;margin-top:-48px;padding-bottom:28px}.portrait{width:135px;height:135px;border-radius:22px}.introcopy{padding-top:0}.grid,.edu{grid-template-columns:1fr}.section{padding:26px 0}.contact{padding:24px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Khaled Darwish","url":"https://khaled-darwish-fx.github.io/","jobTitle":"IT Support Specialist","address":{"@type":"PostalAddress","addressLocality":"Lappeenranta","addressCountry":"FI"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Zarqa University"},{"@type":"EducationalOrganization","name":"Saimaan ammattiopisto Sampo"}],"sameAs":["https://www.linkedin.com/in/khaled-darwish-fx/"]}</script>
 </head>
-
 <body>
-
-  <header>
-    <h1>Khaled Darwish</h1>
-    <p>IT Support Specialist | Software Engineering Graduate</p>
-    <p>AI & Cloud Computing Enthusiast</p>
-    <p>Lappeenranta, Finland</p>
-  </header>
-
-  <nav>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <main>
-
-    <section id="about">
-      <h2>About Me</h2>
-
-      <p>
-        I am an IT professional with a Bachelor's degree in
-        Software Engineering from Zarqa University, Jordan,
-        and a Finnish Vocational Qualification in Information
-        and Communications Technology from Saimaan ammattiopisto Sampo.
-      </p>
-
-      <p>
-        I currently work in IT support for the City of Lappeenranta,
-        Finland, providing technical assistance to employees and
-        students across municipal institutions.
-      </p>
-
-      <p>
-        My professional background includes computer maintenance,
-        network troubleshooting, technical support, and maintenance
-        department management.
-      </p>
-
-      <p>
-        I am particularly interested in Artificial Intelligence,
-        Cloud Computing, IT Infrastructure, and modern digital
-        technologies.
-      </p>
-    </section>
-
-    <section id="experience">
-      <h2>Professional Experience</h2>
-
-      <h3>IT Support Specialist</h3>
-      <p><strong>City of Lappeenranta, Finland</strong></p>
-      <p>
-        Providing IT support to employees and students,
-        troubleshooting hardware, software, and connectivity issues,
-        and supporting digital services.
-      </p>
-
-      <h3>Computer Maintenance Department Manager</h3>
-      <p><strong>Stallions for Computer, Jordan</strong></p>
-      <p>
-        Managed computer maintenance operations and coordinated
-        technical troubleshooting and repair services.
-      </p>
-
-      <h3>Computer and Network Maintenance Technician</h3>
-      <p><strong>Space Data Systems (SDS), Jordan</strong></p>
-      <p>
-        Provided technical support and maintenance services for
-        computer systems, hardware, software, and networks.
-      </p>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-
-      <h3>Bachelor's Degree in Software Engineering</h3>
-      <p>Zarqa University, Jordan</p>
-
-      <h3>Vocational Qualification in ICT</h3>
-      <p>Saimaan ammattiopisto Sampo, Finland | 2025</p>
-    </section>
-
-    <section id="skills">
-      <h2>Technical Skills</h2>
-
-      <div class="skills">
-        <span class="skill">IT Support</span>
-        <span class="skill">Technical Troubleshooting</span>
-        <span class="skill">Software Engineering</span>
-        <span class="skill">Computer Hardware</span>
-        <span class="skill">Computer Networking</span>
-        <span class="skill">Microsoft 365</span>
-        <span class="skill">Computer Maintenance</span>
-        <span class="skill">End-User Support</span>
-        <span class="skill">Problem Solving</span>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Connect With Me</h2>
-
-      <p>
-        Interested in connecting professionally?
-        Visit my LinkedIn profile.
-      </p>
-
-      <a class="button"
-         href="https://www.linkedin.com/in/khaled-darwish-fx/"
-         target="_blank"
-         rel="noopener noreferrer">
-        View My LinkedIn
-      </a>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>© 2026 Khaled Darwish. All rights reserved.</p>
-  </footer>
-
-</body>
-</html>
+<div class="topbar"><div class="shell topinner"><a class="brand" href="#top">KHALED<span>.</span>DARWISH</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></div>
+<header id="top"><div class="cover" role="img" aria-label="Technology-themed cover highlighting IT Support, Software Engineering, AI and Cloud Computing"></div><div class="shell intro"><img class="portrait" src="profile%20pic.jpeg" alt="Portrait of Khaled Darwish" width="175" height="175"><div class="introcopy"><p class="eyebrow">Lappeenranta, Finland · IT Professional</p><h1>Khaled Darwish</h1><p class="headline">IT Support Specialist <span aria-hidden="true">·</span> Software Engineering Graduate</p><p class="sub">Helping people and organizations solve technology challenges. Passionate about dependable digital infrastructure, software engineering, AI and cloud technologies.</p><div class="actions"><a class="btn primary" href="#experience">Explore my experience ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/khaled-darwish-fx/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div></div></div></header>
+<main class="shell"><section class="section" id="about"><div class="sectiontitle"><h2>About Me</h2></div><p class="lead">I am an IT professional with a Bachelor's degree in Software Engineering from Zarqa University, Jordan, and a Finnish Vocational Qualification in Information and Communications Technology from Saimaan ammattiopisto Sampo. I currently provide IT support for the City of Lappeenranta, assisting employees and students with everyday technology challenges.</p><p class="lead">My background includes computer maintenance, networking, technical troubleshooting and maintenance department management. I am especially interested in AI, cloud computing and modern digital infrastructure.</p></section>
+<section class="section" id="expertise"><div class="sectiontitle"><h2>Areas of Focus</h2></div><div class="grid"><article class="card"><span class="number">01 / SUPPORT</span><h3>IT Support & Infrastructure</h3><p>Practical support for devices, applications, connectivity and digital services in busy working environments.</p></article><article class="card"><span class="number">02 / ENGINEERING</span><h3>Software Engineering</h3><p>An academic foundation in software systems, analytical thinking and structured problem-solving.</p></article><article class="card"><span class="number">03 / EXPLORATION</span><h3>AI & Cloud Technologies</h3><p>Professional interests in intelligent solutions, cloud platforms and the evolution of digital infrastructure.</p></article></div></section>
+<section class="section" id="experience"><div class="sectiontitle"><h2>Professional Experience</h2></div><div class="timeline"><article class="job"><h3>IT Support Specialist</h3><p class="org">City of Lappeenranta · Finland</p><p>Providing technical support to employees and students, troubleshooting hardware, software and connectivity issues, and supporting digital services.</p></article><article class="job"><h3>Computer Maintenance Department Manager</h3><p class="org">Stallions for Computer · Jordan</p><p>Managed computer maintenance operations and coordinated technical troubleshooting and repair services.</p></article><article class="job"><h3>Computer and Network Maintenance Technician</h3><p class="org">Space Data Systems (SDS) · Jordan</p><p>Provided technical support and maintenance for computer systems, hardware, software and networks.</p></article></div></section>
+<section class="section" id="education"><div class="sectiontitle"><h2>Education</h2></div><div class="edu"><article class="card"><span class="number">UNIVERSITY</span><h3>Bachelor's Degree in Software Engineering</h3><p>Zarqa University · Jordan</p></article><article class="card"><span class="number">VOCATIONAL · 2025</span><h3>Vocational Qualification in ICT</h3><p>Saimaan ammattiopisto Sampo · Finland</p></article></div></section>
+<section class="section" id="skills"><div class="sectiontitle"><h2>Technical Skills</h2></div><div class="tags"><span class="tag">IT Support</span><span class="tag">Technical Troubleshooting</span><span class="tag">Software Engineering</span><span class="tag">Computer Hardware</span><span class="tag">Computer Networking</span><span class="tag">Microsoft 365</span><span class="tag">Computer Maintenance</span><span class="tag">End-User Support</span><span class="tag">Problem Solving</span></div></section>
+<section class="section" id="contact"><div class="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Let's build meaningful connections.</h2><p>Interested in my professional background or connecting about technology? Find me on LinkedIn.</p><a class="btn primary" href="https://www.linkedin.com/in/khaled-darwish-fx/" target="_blank" rel="noopener noreferrer">Visit my LinkedIn ↗</a></div></section></main>
+<footer><div class="shell footinner"><span>© 2026 Khaled Darwish. All rights reserved.</span><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
+EOF
+ls -lh /mnt/data/index.html
